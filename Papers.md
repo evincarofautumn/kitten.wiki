@@ -4,6 +4,8 @@ These papers, and these people, have been influential in the design and implemen
 
  * Manfred von Thun. *Mathematical Foundations of Joy*
 
+ * Brent Kirby. *The Theory of Concatenative Combinators*
+
  * Christopher Diggins. *Simple Type Inference for Higher-order Stack-oriented Languages*
 
  * Daan Leijen. *Extensible Records with Scoped Labels*
