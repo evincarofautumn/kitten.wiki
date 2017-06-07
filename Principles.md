@@ -56,3 +56,14 @@ Most programmers are familiar with the notational conventions of C-family langua
 * Type parameters: `<…, …, …>`
 
 * Field access: `.label`
+
+## Semantic Syntax
+
+Syntax should respect existing conventions in programming, mathematics, and natural language. It should be easy to type, not employing long chains of distinct symbols or shift characters. It should be easy to type on a US-English or UK-English keyboard layout, and not too difficult to type on other common layouts. So `&&` is fine because it’s just as easy to type `&` twice as it is to type once, but `<&>` is suspect. (It’s fine if libraries want to use such notation; it just shouldn’t be in the common vocabulary.) Things that get a free pass include punctuation marks that appear in natural language (`.`, `,`, `/`, `?`, `:`, `;`, `'`, `"`, `“`, `”`, `‘`, `’`, `...`, `…`, &c.) and programming-flavoured mathematical operators (`+`, `-`, `*`, `/`, `%`, `^`, `<`, `>`, `<=`, `>=`, `=`, `<>`, `->`, `→`, &c.).
+
+The proper Unicode symbols should be available for any built-in language syntax or operator in the common vocabulary, always with an ASCII fallback. Some symbols should not be used at all:
+
+ * <code>`</code>: A backtick is an accent mark, not a quote.
+ * `$`: A dollar sign is a currency symbol, not a sigil.
+
+Unabbreviated names (`fold_left`) should be preferred over abbreviations (`foldl`), but abbreviations (`max`) are preferable over symbols (`>?`) because even shortened words are more mnemonic and searchable than operators.
